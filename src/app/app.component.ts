@@ -5,7 +5,6 @@ import { RouterLink, RouterOutlet } from '@angular/router';
 import { IndiceComponent } from './indice/indice.component';
 import { DicionarioComponent } from './dicionario/dicionario.component';
 import { ConjugadorComponent } from './conjugador/conjugador.component';
-import { GensImagePasterComponent } from './gensimagepaster/gensimagepaster.component';
 import { $ } from 'jquery';
 
 @Component({
@@ -17,8 +16,7 @@ import { $ } from 'jquery';
 		RouterOutlet,
 		IndiceComponent,
 		//DicionarioComponent,
-		ConjugadorComponent//,
-		//GensImagePasterComponent
+		ConjugadorComponent
 	],
 	templateUrl: './app.component.html',
 	styleUrls: ['./app.component.css']
