@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { RouterLink } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
@@ -9,6 +9,7 @@ import { FormsModule } from '@angular/forms';
   standalone: true,
   imports: [FormsModule, RouterLink],
   templateUrl: './indice.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./indice.component.css']
 })
 export class IndiceComponent {

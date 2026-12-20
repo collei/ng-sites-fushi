@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { RouterLink, RouterOutlet } from '@angular/router';
 
@@ -17,6 +17,7 @@ import { $ } from 'jquery';
     ConjugadorComponent
 ],
 	templateUrl: './app.component.html',
+	changeDetection: ChangeDetectionStrategy.Eager,
 	styleUrls: ['./app.component.css']
 })
 export class AppComponent {

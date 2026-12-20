@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 import { HttpClient } from '@angular/common/http';
@@ -9,6 +9,7 @@ import { ActivatedRoute } from '@angular/router';
 	standalone: true,
 	imports: [],
 	templateUrl: './conteudos.component.html',
+	changeDetection: ChangeDetectionStrategy.Eager,
 	styleUrls: ['./conteudos.component.css']
 })
 export class ConteudosComponent {

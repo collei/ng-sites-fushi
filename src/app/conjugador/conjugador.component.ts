@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy, ChangeDetectorRef } from '@angular/core';
+import { Component, OnInit, OnDestroy, ChangeDetectorRef, ChangeDetectionStrategy } from '@angular/core';
 
 import { ConjugarService } from '../conjugar.service';
 import { DataService } from '../data.service';
@@ -9,6 +9,7 @@ import { FormsModule } from '@angular/forms';
 	standalone: true,
 	imports: [FormsModule],
 	templateUrl: './conjugador.component.html',
+	changeDetection: ChangeDetectionStrategy.Eager,
 	styleUrls: ['./conjugador.component.css']
 })
 export class ConjugadorComponent implements OnInit, OnDestroy {

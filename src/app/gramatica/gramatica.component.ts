@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 
 import { ActivatedRoute, Router, RouterEvent } from "@angular/router";
 import { HttpClient } from '@angular/common/http';
@@ -9,6 +9,7 @@ import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 	standalone: true,
 	imports: [],
 	templateUrl: './gramatica.component.html',
+	changeDetection: ChangeDetectionStrategy.Eager,
 	styleUrls: ['./gramatica.component.css']
 })
 export class GramaticaComponent {

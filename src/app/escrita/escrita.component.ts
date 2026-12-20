@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { FormsModule } from '@angular/forms';
 import { TranscreverService } from '../transcrever.service';
@@ -8,6 +8,7 @@ import { TranscreverService } from '../transcrever.service';
 	standalone: true,
 	imports: [FormsModule],
 	templateUrl: './escrita.component.html',
+	changeDetection: ChangeDetectionStrategy.Eager,
 	styleUrls: ['./escrita.component.css']
 })
 export class EscritaComponent {

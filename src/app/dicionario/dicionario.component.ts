@@ -1,4 +1,4 @@
-import { Component, OnInit, inject, signal, SimpleChanges } from '@angular/core';
+import { Component, OnInit, inject, signal, SimpleChanges, ChangeDetectionStrategy } from '@angular/core';
 
 import { HttpClient } from '@angular/common/http';
 import { ActivatedRoute } from "@angular/router";
@@ -10,6 +10,7 @@ import { on } from '../searcher';
   standalone: true,
   imports: [],
   templateUrl: './dicionario.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./dicionario.component.css']
 })
 export class DicionarioComponent implements OnInit {
