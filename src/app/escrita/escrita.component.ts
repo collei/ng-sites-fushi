@@ -1,12 +1,12 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { FormsModule } from '@angular/forms';
 import { TranscreverService } from '../transcrever.service';
 
 @Component({
 	selector: 'app-escrita',
 	standalone: true,
-	imports: [CommonModule, FormsModule],
+	imports: [FormsModule],
 	templateUrl: './escrita.component.html',
 	styleUrls: ['./escrita.component.css']
 })

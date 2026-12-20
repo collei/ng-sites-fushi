@@ -1,5 +1,5 @@
 import { Component, OnInit, inject, signal, SimpleChanges } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { HttpClient } from '@angular/common/http';
 import { ActivatedRoute } from "@angular/router";
 import { DataService } from '../data.service';
@@ -8,7 +8,7 @@ import { on } from '../searcher';
 @Component({
   selector: 'app-dicionario',
   standalone: true,
-  imports: [CommonModule],
+  imports: [],
   templateUrl: './dicionario.component.html',
   styleUrls: ['./dicionario.component.css']
 })

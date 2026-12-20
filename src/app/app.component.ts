@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { RouterLink, RouterOutlet } from '@angular/router';
 
 import { IndiceComponent } from './indice/indice.component';
@@ -11,13 +11,11 @@ import { $ } from 'jquery';
 	selector: 'app-root',
 	standalone: true,
 	imports: [
-		CommonModule,
-		RouterLink,
-		RouterOutlet,
-		IndiceComponent,
-		//DicionarioComponent,
-		ConjugadorComponent
-	],
+    RouterLink,
+    RouterOutlet,
+    IndiceComponent,
+    ConjugadorComponent
+],
 	templateUrl: './app.component.html',
 	styleUrls: ['./app.component.css']
 })

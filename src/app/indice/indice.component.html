@@ -1,55 +1,65 @@
 <div class="row">
-	<div class="col-7">
-		<input class="form-control" name="dicbusca" [(ngModel)]="dicbusca" placeholder="Buscar termo no dicionário">
-	</div>
-	<div class="col-4">
-		<a class="btn btn-success" [routerLink]="dicBusca()"><span style="font-size: 150%; line-height: 0.45em;">&#x2315;</span>&nbsp;Realizar&nbsp;Busca</a>
-	</div>
+  <div class="col-7">
+    <input class="form-control" name="dicbusca" [(ngModel)]="dicbusca" placeholder="Buscar termo no dicionário">
+  </div>
+  <div class="col-4">
+    <a class="btn btn-success" [routerLink]="dicBusca()"><span style="font-size: 150%; line-height: 0.45em;">&#x2315;</span>&nbsp;Realizar&nbsp;Busca</a>
+  </div>
 </div>
 
 <div class="row mt-4 px-2">
-	<h5>Fushi-Português</h5>
-	<div class="col-auto mb-1 px-1" *ngFor="let letra of indice_fushi">
-		<a class="btn btn-sm btn-info letra-dicionario" routerLink="dic/fushi/{{ letra }}">
-			{{ letra.toUpperCase() }}
-		</a>
-	</div>
+  <h5>Fushi-Português</h5>
+  @for (letra of indice_fushi; track letra) {
+    <div class="col-auto mb-1 px-1">
+      <a class="btn btn-sm btn-info letra-dicionario" routerLink="dic/fushi/{{ letra }}">
+        {{ letra.toUpperCase() }}
+      </a>
+    </div>
+  }
 </div>
 
 <div class="row mt-4 px-2">
-	<h5>Português-Fushi</h5>
-	<div class="col-auto mb-1 px-1" *ngFor="let letra of indice_portuguese">
-		<a class="btn btn-sm btn-success letra-dicionario" routerLink="dic/portuguese/{{ letra }}">
-			{{ letra.toUpperCase() }}
-		</a>
-	</div>
+  <h5>Português-Fushi</h5>
+  @for (letra of indice_portuguese; track letra) {
+    <div class="col-auto mb-1 px-1">
+      <a class="btn btn-sm btn-success letra-dicionario" routerLink="dic/portuguese/{{ letra }}">
+        {{ letra.toUpperCase() }}
+      </a>
+    </div>
+  }
 </div>
 
 <div class="row mt-4">
-	<h5>Tópicos</h5>
-	<div class="col" style="padding: 0 32px 0 18px !important;">
-		<div class="row">
-			<div class="col-4">
-				<div class="row mb-2 px-1 align-top" *ngFor="let botao of getTopico('grammar')">
-					<a class="btn btn-sm btn-primary topico" routerLink="{{ botao.link }}">
-						{{ botao.label }}
-					</a>
-				</div>
-			</div>
-			<div class="col-4">
-				<div class="row mb-2 px-2 align-top" *ngFor="let botao of getTopico('writing')">
-					<a class="btn btn-sm btn-success topico" routerLink="{{ botao.link }}">
-						{{ botao.label }}
-					</a>
-				</div>
-			</div>
-			<div class="col-4">
-				<div class="row mb-2 px-2 align-top" *ngFor="let botao of getTopico('other')">
-					<a class="btn btn-sm btn-secondary topico" routerLink="{{ botao.link }}">
-						{{ botao.label }}
-					</a>
-				</div>
-			</div>
-		</div>
-	</div>
+  <h5>Tópicos</h5>
+  <div class="col" style="padding: 0 32px 0 18px !important;">
+    <div class="row">
+      <div class="col-4">
+        @for (botao of getTopico('grammar'); track botao) {
+          <div class="row mb-2 px-1 align-top">
+            <a class="btn btn-sm btn-primary topico" routerLink="{{ botao.link }}">
+              {{ botao.label }}
+            </a>
+          </div>
+        }
+      </div>
+      <div class="col-4">
+        @for (botao of getTopico('writing'); track botao) {
+          <div class="row mb-2 px-2 align-top">
+            <a class="btn btn-sm btn-success topico" routerLink="{{ botao.link }}">
+              {{ botao.label }}
+            </a>
+          </div>
+        }
+      </div>
+      <div class="col-4">
+        @for (botao of getTopico('other'); track botao) {
+          <div class="row mb-2 px-2 align-top">
+            <a class="btn btn-sm btn-secondary topico" routerLink="{{ botao.link }}">
+              {{ botao.label }}
+            </a>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
 </div>

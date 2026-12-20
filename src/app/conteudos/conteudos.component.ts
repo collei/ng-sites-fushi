@@ -1,5 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 import { HttpClient } from '@angular/common/http';
 import { ActivatedRoute } from '@angular/router';
@@ -7,7 +7,7 @@ import { ActivatedRoute } from '@angular/router';
 @Component({
 	selector: 'app-conteudos',
 	standalone: true,
-	imports: [CommonModule],
+	imports: [],
 	templateUrl: './conteudos.component.html',
 	styleUrls: ['./conteudos.component.css']
 })

@@ -1,5 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { ActivatedRoute, Router, RouterEvent } from "@angular/router";
 import { HttpClient } from '@angular/common/http';
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
@@ -7,7 +7,7 @@ import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 @Component({
 	selector: 'app-gramatica',
 	standalone: true,
-	imports: [CommonModule],
+	imports: [],
 	templateUrl: './gramatica.component.html',
 	styleUrls: ['./gramatica.component.css']
 })
